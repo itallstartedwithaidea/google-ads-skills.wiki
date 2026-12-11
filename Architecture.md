@@ -204,4 +204,4 @@ google-ads-skills/
 
 ---
 
-← [MCP Server](google‐ads‐mcp) | [Security →](Security)
+← [MCP Server](google-ads-mcp) | [Security →](Security)

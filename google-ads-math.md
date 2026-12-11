@@ -210,4 +210,4 @@ Claude automatically offers "what if" variations:
 
 ---
 
-← [Write Operations](google‐ads‐write) | [MCP Server →](google‐ads‐mcp)
+← [Write Operations](google-ads-write) | [MCP Server →](google-ads-mcp)

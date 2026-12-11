@@ -183,4 +183,4 @@ Google Ads API Basic Access: 15,000 operations/day, 4 requests/second. The skill
 
 ---
 
-← [Home](Home) | [Audit →](google‐ads‐audit)
+← [Home](Home) | [Audit →](google-ads-audit)

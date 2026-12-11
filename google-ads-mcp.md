@@ -175,4 +175,4 @@ Expected: a table of account names, IDs, and statuses. If this works, your conne
 
 ---
 
-← [Math & Forecasting](google‐ads‐math) | [Architecture →](Architecture)
+← [Math & Forecasting](google-ads-math) | [Architecture →](Architecture)

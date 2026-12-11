@@ -215,4 +215,4 @@ Type CONFIRM to pause all 5 campaigns.
 
 ---
 
-← [Audit](google‐ads‐audit) | [Math & Forecasting →](google‐ads‐math)
+← [Audit](google-ads-audit) | [Math & Forecasting →](google-ads-math)

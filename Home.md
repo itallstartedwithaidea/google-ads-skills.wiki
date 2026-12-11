@@ -10,11 +10,11 @@ Google Ads Skills is a collection of [Anthropic Agent Skills](https://github.com
 
 | Skill | Purpose | Requires API? |
 |---|---|---|
-| [**google-ads-analysis**](google‐ads‐analysis) | Campaign performance reporting, GAQL query patterns, anomaly detection, wasted spend identification | Yes (via MCP) |
-| [**google-ads-audit**](google‐ads‐audit) | Structured 7-dimension account audit with severity ratings and 30/60/90-day action plans | Yes (via MCP) |
-| [**google-ads-write**](google‐ads‐write) | Safe write operations using the Confirm-Execute-Postcheck (CEP) protocol | Yes (via MCP) |
-| [**google-ads-math**](google‐ads‐math) | PPC math — CPA, ROAS, budget projections, impression share opportunity, break-even analysis | **No** |
-| [**google-ads-mcp**](google‐ads‐mcp) | MCP server configuration for live Google Ads API access | Setup guide |
+| [**google-ads-analysis**](google-ads-analysis) | Campaign performance reporting, GAQL query patterns, anomaly detection, wasted spend identification | Yes (via MCP) |
+| [**google-ads-audit**](google-ads-audit) | Structured 7-dimension account audit with severity ratings and 30/60/90-day action plans | Yes (via MCP) |
+| [**google-ads-write**](google-ads-write) | Safe write operations using the Confirm-Execute-Postcheck (CEP) protocol | Yes (via MCP) |
+| [**google-ads-math**](google-ads-math) | PPC math — CPA, ROAS, budget projections, impression share opportunity, break-even analysis | **No** |
+| [**google-ads-mcp**](google-ads-mcp) | MCP server configuration for live Google Ads API access | Setup guide |
 
 ## Quick Navigation
 
@@ -23,11 +23,11 @@ Google Ads Skills is a collection of [Anthropic Agent Skills](https://github.com
 - **[Architecture](Architecture)** — How skills work together and data flow
 
 ### Skill Guides
-- **[Analysis](google‐ads‐analysis)** — Performance reporting and anomaly detection
-- **[Audit](google‐ads‐audit)** — 7-dimension account health assessment
-- **[Write Operations](google‐ads‐write)** — Safe mutations with CEP protocol
-- **[Math & Forecasting](google‐ads‐math)** — PPC calculations (no API needed)
-- **[MCP Server](google‐ads‐mcp)** — Live API setup and configuration
+- **[Analysis](google-ads-analysis)** — Performance reporting and anomaly detection
+- **[Audit](google-ads-audit)** — 7-dimension account health assessment
+- **[Write Operations](google-ads-write)** — Safe mutations with CEP protocol
+- **[Math & Forecasting](google-ads-math)** — PPC calculations (no API needed)
+- **[MCP Server](google-ads-mcp)** — Live API setup and configuration
 
 ### Reference
 - **[Security & Safety](Security)** — Write safety protocols, rate limiting, error handling

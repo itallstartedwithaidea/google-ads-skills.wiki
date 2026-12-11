@@ -182,4 +182,4 @@ After the audit, Claude offers a phased implementation plan:
 
 ---
 
-← [Analysis](google‐ads‐analysis) | [Write Operations →](google‐ads‐write)
+← [Analysis](google-ads-analysis) | [Write Operations →](google-ads-write)
