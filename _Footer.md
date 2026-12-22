@@ -1,1 +1,1 @@
-[Google Ads Skills for Claude](https://github.com/itallstartedwithaidea/google-ads-skills) · Apache 2.0 · Built by [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · Powered by [googleadsagent.ai](https://googleadsagent.ai)
+[Google Ads Skills for Claude](https://github.com/itallstartedwithaidea/google-ads-skills) · Apache 2.0 · Built by [itallstartedwithaidea](https://github.com/itallstartedwithaidea) · Powered by [ahmeego.com](https://ahmeego.com)

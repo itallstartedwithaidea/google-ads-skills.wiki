@@ -177,7 +177,7 @@ Every write operation records:
 
 ## Production Safety (Buddy)
 
-The production system at [googleadsagent.ai](https://googleadsagent.ai) adds additional layers:
+The production system at [ahmeego.com](https://ahmeego.com) adds additional layers:
 
 - **AES-256-GCM encryption** for stored API keys
 - **Per-user rate limiting** via Cloudflare Workers

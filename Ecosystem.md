@@ -76,7 +76,7 @@ A full Gemini CLI extension with an integrated Node.js MCP server, custom comman
 
 | | |
 |---|---|
-| **URL** | [googleadsagent.ai](https://googleadsagent.ai) |
+| **URL** | [ahmeego.com](https://ahmeego.com) |
 | **Platform** | Cloudflare (Workers, Durable Objects, KV, D1, R2, Vectorize) |
 | **Type** | Production SaaS |
 | **Features** | Semantic memory, encrypted BYOK, real-time WebSocket, monitoring, billing, multi-provider AI |

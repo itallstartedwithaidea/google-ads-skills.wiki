@@ -18,5 +18,5 @@
 ### Links
 - [GitHub Repo](https://github.com/itallstartedwithaidea/google-ads-skills)
 - [MCP Server](https://github.com/itallstartedwithaidea/google-ads-mcp)
-- [googleadsagent.ai](https://googleadsagent.ai)
+- [ahmeego.com](https://ahmeego.com)
 - [Anthropic Skills](https://github.com/anthropics/skills)
